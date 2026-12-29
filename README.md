@@ -2,8 +2,7 @@
 
 ## Classical Guitar - Diploma of Associate
 <br>
-
-
+<img width="750" height="550" alt="diploma" src="https://github.com/user-attachments/assets/723e468e-3472-415f-bb2a-304607c0907b" />
 <br>
 
 ## CompTIA A+ 
