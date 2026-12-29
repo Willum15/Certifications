@@ -1,4 +1,10 @@
-# Certifications
+# Certificates
+
+## Classical Guitar - Diploma of Associate
+<br>
+
+<br>
+
 ## CompTIA A+ 
 <br>
 <img width="750" height="550" alt="CompTIA_A+" src="https://github.com/user-attachments/assets/90c15233-092c-441d-a529-3a98e2d46847" />
@@ -15,7 +21,9 @@
 <br>
 
 ## Sophos Firewall Engineer
-
+<br>
+<img width="750" height="550" alt="image (1)" src="https://github.com/user-attachments/assets/f4e1b4e4-b3bd-452e-887a-61fc24c0bd45" />
+<br>
 
 
 
